@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" fill="none"/>
+  <g fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1">
+    <path d="M0 20H120"/>
+    <path d="M0 40H120"/>
+    <path d="M0 60H120"/>
+    <path d="M0 80H120"/>
+    <path d="M0 100H120"/>
+    <path d="M20 0V120"/>
+    <path d="M40 0V120"/>
+    <path d="M60 0V120"/>
+    <path d="M80 0V120"/>
+    <path d="M100 0V120"/>
+  </g>
+</svg>
